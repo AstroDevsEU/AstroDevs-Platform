@@ -2,6 +2,7 @@
 
 # AstroDevs Platform
 
-Welcome to the official repository for AstroDevs Platform, a project by AstroDevs Studio.
+Welcome to the official repository for AstroDevs Platform, a project by AstroDevs.
+https://astrodevs.eu
 
 [View the current platform version](./VERSION.txt)
